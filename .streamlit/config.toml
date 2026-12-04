@@ -1,0 +1,17 @@
+[theme]
+primaryColor = "#14B8A6"
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F8FAFC"
+font = "sans serif"
+
+[client]
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+enableStaticServing = false
+enableXsrfProtection = true
+enableCORS = true

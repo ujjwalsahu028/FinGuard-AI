@@ -1,0 +1,2 @@
+control_sample_size,treatment_sample_size,control_success_rate,treatment_success_rate,absolute_uplift_pp,relative_uplift_percent,z_statistic,p_value,confidence_lower_pp,confidence_upper_pp,statistical_decision,business_decision,data_source
+5000,5000,92.04,94.84,2.8000000000000025,3.0421555845284685,5.6547017180585115,1.5611715224551263e-08,1.8323188621560453,3.7740548728611394,Reject Null Hypothesis,Recommend Controlled Rollout,Simulated A/B experiment

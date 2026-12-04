@@ -1,0 +1,11 @@
+transaction_id,country,amount,status,payment_method
+1001,Singapore,250,Success,Wallet
+1002,Malaysia,120,Failed,Card
+1003,Indonesia,80,Success,Wallet
+1004,Singapore,450,Success,Card
+1005,Malaysia,200,Success,Wallet
+1006,Indonesia,150,Failed,Card
+1007,Singapore,320,Success,Bank
+1008,Malaysia,90,Success,Card
+1009,Indonesia,180,Success,Wallet
+1010,Singapore,500,Failed,Bank

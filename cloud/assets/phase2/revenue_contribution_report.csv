@@ -1,0 +1,7 @@
+country,estimated_revenue,revenue_contribution,cumulative_contribution,data_source
+Philippines,64809.22,17.03,17.03,Synthetic transactions (SGD)
+Vietnam,64054.88,16.83,33.85,Synthetic transactions (SGD)
+Indonesia,63976.35,16.81,50.66,Synthetic transactions (SGD)
+Thailand,63356.52,16.64,67.3,Synthetic transactions (SGD)
+Malaysia,62450.67,16.41,83.71,Synthetic transactions (SGD)
+Singapore,62004.04,16.29,100.0,Synthetic transactions (SGD)

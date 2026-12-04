@@ -1,0 +1,3 @@
+# Preserve exact bytes verified by cloud/assets/manifest.json.
+/transactions_cleaned.csv -text
+/cloud/assets/** -text

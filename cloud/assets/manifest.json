@@ -1,0 +1,14 @@
+{
+  "data_source": "synthetic",
+  "files": {
+    "cloud/assets/phase1/FinGuard_AB_Testing_Report.xlsx": "fecc412e6aa69c5b9ac29bd8477fbe2fa9d7204865aa5b78bc1ca2a7d0824808",
+    "cloud/assets/phase1/FinGuard_Management_Report.xlsx": "a9223c2fb8c649c2d67ff2502ce62ac8bc6462cc5d1514d15128f8a439652811",
+    "cloud/assets/phase1/ab_statistical_report.csv": "b34535076023fca9d24a3a6c62454d5d118406972c175ccf6e9792d843663075",
+    "cloud/assets/phase1/business_recommendations.txt": "d2ae900449e4149851d68e3a905b7899e09b1635d363084564d3fad9561f5b7f",
+    "cloud/assets/phase1/chi_square_report.csv": "8c6fc62cf133a35b025f14755e8eeab3033183d48a253699228255f071501002",
+    "cloud/assets/phase1/hypothesis_testing_report.csv": "14f37d81d1cd87f4327c637b02cd015d829c98b282b28c218a50a585670b73a0",
+    "cloud/assets/phase2/FinGuard_Executive_Report.xlsx": "61acdaeb0ed5be89ebae8b16b4aead115ce5f11306bb1d5687ca2636d192e422",
+    "cloud/assets/phase2/revenue_contribution_report.csv": "0d3d85f9837fc525d5cf0171b918f4747ac86ff531d020f80bfcbc9cb6e17377",
+    "transactions_cleaned.csv": "59c88370d34ea555c09652faee180f81e5303ab91c30e3d9edf72eab2abe6921"
+  }
+}

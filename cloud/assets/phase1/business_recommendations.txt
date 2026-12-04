@@ -1,0 +1,14 @@
+FINGUARD AI - MANAGEMENT REPORT
+=============================================
+Data Source: Synthetic Dataset
+Total Transactions: 9,900
+Success Rate: 92.14%
+Estimated Revenue: SGD 380,651.68
+Failure Rate: 7.86%
+Total Transaction Value: SGD 24,828,656.70
+Success and failure rates divide the respective outcome count by all attempts. Total transaction value sums all attempted amounts in SGD. Estimated commission applies Wallet 1.5%, Card 2.5%, and Bank 1.0% to successful amounts only.
+
+SIMULATED BUSINESS RECOMMENDATIONS
+1. Payment performance needs improvement.
+2. Investigate payment failures in Card.
+3. Review growth opportunities in Philippines.

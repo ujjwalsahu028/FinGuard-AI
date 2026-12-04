@@ -1,0 +1,2 @@
+test,chi_square_statistic,p_value,degrees_of_freedom,cramers_v,effect_size,decision,recommendation,data_source
+Chi-Square Test of Independence,2.3791735318665674,0.3043470046351898,2,0.01550227592240574,Very Weak Association,Fail to Reject Null Hypothesis,Continue monitoring. Insufficient evidence of payment method association.,Synthetic transactions (SGD)
